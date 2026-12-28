@@ -7,11 +7,12 @@ Library to render terastitched volumes
 
 This is a pure Python library that uses the XML output of 
 [Terastitcher](https://github.com/abria/TeraStitcher)
-to load stitched volumes. Example usage:
+to load stitched volumes. Set `xml_path` to the path of the TeraStitcher XML file
+and import `tsv.volume` explicitly. Importing `tsv` alone does not load the submodule.
 
 ```python
 
-import tsv
+import tsv.volume
 import numpy as np
 
 volume = tsv.volume.TSVVolume.load(xml_path)
